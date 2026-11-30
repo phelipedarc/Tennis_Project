@@ -96,12 +96,12 @@ A metodologia e os resultados principais estão descritos no trabalho preparado 
 
 ## 9. Nota sobre as Versões `YOLOv10n` e `YOLOv10s`
 
-Os resultados apresentados no artigo associado a este repositório foram obtidos utilizando a arquitetura **YOLOv10n**.
+Os resultados apresentados no artigo associado a este repositório foram obtidos utilizando a arquitetura **YOLOv10n** (Nano version).
 
-O arquivo `1TRAIN_BOX_GPU.py` atualmente disponível no repositório utiliza:
+O arquivo `1TRAIN_BOX_GPU.py`, atualmente disponível no repositório, pode ser modificado para usar qualquer arquitetura da YOLO:
 
 ```python
-model = YOLO("yolov10s.pt")
+model = YOLO("yolov10n.pt")
 ```
 
-Esse arquivo corresponde a um experimento posterior realizado com a arquitetura **YOLOv10s** e faz parte da evolução contínua do trabalho de Pesquisa e Desenvolvimento. Portanto, a presença de `yolov10s.pt` nesse script não indica que a YOLOv10s tenha sido utilizada para gerar os resultados apresentados na publicação associada.
+A utilização da versão "small" (yolov10s.pt) corresponde a um experimento posterior realizado e faz parte da evolução contínua do trabalho de Pesquisa e Desenvolvimento. 
