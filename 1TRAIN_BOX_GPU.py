@@ -18,7 +18,7 @@ torch.cuda.device_count()
 #Hyper_Parameters:
 
 PATIENCE = 200
-PROJECT_NAME = 'YOLOv10s_1008'
+PROJECT_NAME = 'YOLOv10n_1008'
 BATCH = 128
 TRAIN_yaml = "/tf/astrodados/TennisPlayerDetection_dataset/NEW/newdataset.yaml"
 EPOCHS = 1000
@@ -32,7 +32,7 @@ print(f" - Epochs: {EPOCHS}\n")
 
 # Initialize model
 print("Loading YOLO model...")
-model = YOLO("yolov10s.pt")
+model = YOLO("yolov10n.pt")
 print("Model loaded successfully!\n")
 
 print("\nStarting training process...")
